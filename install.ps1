@@ -38,6 +38,7 @@ $srcDir = $PSScriptRoot
 Copy-Item (Join-Path $srcDir "outlook_mcp.py") $InstallDir -Force
 Copy-Item (Join-Path $srcDir "outlook_api.py") $InstallDir -Force
 Copy-Item (Join-Path $srcDir "outlook_tokens.py") $InstallDir -Force
+Copy-Item (Join-Path $srcDir "web_session.py") $InstallDir -Force
 
 $entryPoint = Join-Path $InstallDir "outlook_mcp.py"
 Write-Host "Copied server files to $InstallDir" -ForegroundColor Green
